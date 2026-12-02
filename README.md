@@ -1,6 +1,6 @@
 # LeadReff: AI-Enabled CRM & Lead-Gen Platform
 
-> 🔒 **Showcase repo.** LeadReff is a live product with real client data, so the source code is private. This page covers what I built and how it works. I'm happy to walk through the code in an interview.
+> 🔒 **Showcase repo.** LeadReff is a live product with real client data, so the source code is private. This page covers what I built and how it works.
 
 🌐 **Live:** [leadreff.com](https://leadreff.com)
 
