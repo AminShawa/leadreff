@@ -23,4 +23,10 @@ Everything: discovery with clients, product design, full-stack engineering, depl
 React · TypeScript · Supabase (PostgreSQL, auth) · Claude API · Stripe
 
 ## Screenshots
-_Coming soon._
+**Marketing site** ([leadreff.com](https://leadreff.com))
+
+![LeadReff homepage](screenshots/leadreff-1-homepage.png)
+
+**Client portal**: lead credits, pipeline stats, and new leads at a glance
+
+![LeadReff client portal](screenshots/leadreff-2-client-portal.png)
